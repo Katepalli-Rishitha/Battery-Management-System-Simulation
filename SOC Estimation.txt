@@ -1,0 +1,10 @@
+SOC Estimation
+
+SOC is calculated using Coulomb Counting.
+
+SOC=SOC(previous)- (IΔt/Capacity) X 100
+
+Where:
+
+      I = Battery Current
+      Δt = Time Step

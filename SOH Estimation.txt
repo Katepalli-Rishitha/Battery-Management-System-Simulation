@@ -1,0 +1,5 @@
+SOH Estimation
+
+SOH is based on capacity degradation.
+
+SOH= (Current Capacity/Rated Capacity) ×100
